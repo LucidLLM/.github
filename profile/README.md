@@ -26,5 +26,5 @@ LucidLLM Memory is licensed under Apache-2.0.
 - [Set up a self-hosted instance](https://github.com/LucidLLM/memory/blob/v1.1.0/docs/getting-started.md)
 - [Download the v1.1.0 SDKs and read the release notes](https://github.com/LucidLLM/memory/releases/tag/v1.1.0)
 - [Contact Lucid Nodes for support](mailto:support@lucidllm.dev)
-- Copyright 2026 **[Vitaly Yakovlev](https://linkedin.com/in/vityakovlev)** - the original LucidLLM Memory implementation 
+- [Vitaly Yakovlev](https://linkedin.com/in/vityakovlev) - the original LucidLLM implementation 
 - [LucidLLM website](https://lucidllm.dev)
